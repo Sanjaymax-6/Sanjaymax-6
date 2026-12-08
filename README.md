@@ -10,6 +10,20 @@
 
 ---
 
+## 🕹️ ARCADE / CODE RUNNER
+
+<div align="center">
+
+**Collect coins. Dodge bugs. Beat your high score.**
+
+[![Play Code Runner](https://img.shields.io/badge/%E2%96%B6_PLAY_CODE_RUNNER-7C3AED?style=for-the-badge&labelColor=101827)](https://sanjaymax-6.github.io/Sanjaymax-6/game.html)
+
+<sub>Desktop: A / D or arrow keys · Mobile: touch controls</sub>
+
+</div>
+
+---
+
 ## 🎮 PLAYER CARD
 
 <table>
@@ -134,8 +148,6 @@ SIDE QUEST: Building smart tools
 </td>
 </tr>
 </table>
-
-> **Note:** I kept the technologies you previously asked to remove out of the profile. “Currently Exploring” is included only for areas you appear to be learning, so you can verify and adjust if needed.
 
 ---
 
