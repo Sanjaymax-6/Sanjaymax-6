@@ -1,5 +1,10 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Sanjay Sankar — AI & Data Science" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=190&amp;color=0:100E12,50:7D222C,100:100E12&amp;text=SANJAY%20SANKAR&amp;fontSize=48&amp;fontColor=F1D6A0&amp;fontAlignY=40&amp;desc=AI%20%26%20Data%20Science&amp;descSize=22&amp;descAlignY=70" alt="Sanjay Sankar — AI &amp; Data Science" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=78D9E8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Always+building.+Always+learning.;Exploring+AI+and+technology." alt="Always building. Always learning." />
+
+  ![Profile views](https://komarev.com/ghpvc/?username=Sanjaymax-6&label=Profile%20views&color=7D222C&style=flat-square)
+
 </div>
 
 ## 01 / About me
