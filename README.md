@@ -1,9 +1,9 @@
 <div align="center">
   <img width="100%" src="./header.svg" alt="Sanjay Sankar — AI &amp; Data Science" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=78D9E8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Always+building.+Always+learning.;Exploring+AI+and+technology." alt="Always building. Always learning." />
+  <sub>Late nights, good coffee and a little curiosity.</sub>
 
-  ![Profile views](https://komarev.com/ghpvc/?username=Sanjaymax-6&label=Profile%20views&color=7D222C&style=flat-square)
+  ![Profile views](https://komarev.com/ghpvc/?username=Sanjaymax-6&label=Profile%20views&color=86505a&style=flat-square)
 
 </div>
 
@@ -23,13 +23,13 @@ I'm Sanjay Sankar, an Artificial Intelligence and Data Science graduate with a b
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-7D222C?style=flat-square&logo=python&logoColor=F1D6A0)
-![JavaScript](https://img.shields.io/badge/JavaScript-231C20?style=flat-square&logo=javascript&logoColor=F1D6A0)
-![HTML5](https://img.shields.io/badge/HTML5-7D222C?style=flat-square&logo=html5&logoColor=F1D6A0)
-![CSS3](https://img.shields.io/badge/CSS3-231C20?style=flat-square&logo=css&logoColor=F1D6A0)
-![SQL](https://img.shields.io/badge/SQL-7D222C?style=flat-square&logo=postgresql&logoColor=F1D6A0)
-![Git](https://img.shields.io/badge/Git-231C20?style=flat-square&logo=git&logoColor=F1D6A0)
-![GitHub](https://img.shields.io/badge/GitHub-7D222C?style=flat-square&logo=github&logoColor=F1D6A0)
+![Python](https://img.shields.io/badge/Python-86505a?style=flat-square&logo=python&logoColor=f1d7a6)
+![JavaScript](https://img.shields.io/badge/JavaScript-293442?style=flat-square&logo=javascript&logoColor=f1d7a6)
+![HTML5](https://img.shields.io/badge/HTML5-86505a?style=flat-square&logo=html5&logoColor=f1d7a6)
+![CSS3](https://img.shields.io/badge/CSS3-293442?style=flat-square&logo=css&logoColor=f1d7a6)
+![SQL](https://img.shields.io/badge/SQL-86505a?style=flat-square&logo=postgresql&logoColor=f1d7a6)
+![Git](https://img.shields.io/badge/Git-293442?style=flat-square&logo=git&logoColor=f1d7a6)
+![GitHub](https://img.shields.io/badge/GitHub-86505a?style=flat-square&logo=github&logoColor=f1d7a6)
 
 </div>
 
@@ -47,9 +47,9 @@ I'm Sanjay Sankar, an Artificial Intelligence and Data Science graduate with a b
 
 <div align="center">
 
-![OpenCV](https://img.shields.io/badge/OpenCV-231C20?style=flat-square&logo=opencv&logoColor=8BDEEB)
-![Docker](https://img.shields.io/badge/Docker-231C20?style=flat-square&logo=docker&logoColor=8BDEEB)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-231C20?style=flat-square&logo=huggingface&logoColor=8BDEEB)
+![OpenCV](https://img.shields.io/badge/OpenCV-293442?style=flat-square&logo=opencv&logoColor=94d9cc)
+![Docker](https://img.shields.io/badge/Docker-293442?style=flat-square&logo=docker&logoColor=94d9cc)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-293442?style=flat-square&logo=huggingface&logoColor=94d9cc)
 
 </div>
 
@@ -75,10 +75,10 @@ These projects are research and development explorations.
 ## 05 / GitHub activity
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sanjaymax-6&amp;show_icons=true&amp;bg_color=100e12&amp;title_color=e8bc79&amp;text_color=ded6d2&amp;icon_color=ac3842&amp;border_color=604036" alt="GitHub statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaymax-6&amp;layout=compact&amp;bg_color=100e12&amp;title_color=e8bc79&amp;text_color=ded6d2&amp;border_color=604036" alt="Top languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sanjaymax-6&amp;show_icons=true&amp;bg_color=161c28&amp;title_color=e7c48b&amp;text_color=d8dee8&amp;icon_color=b66768&amp;border_color=414b5a" alt="GitHub statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaymax-6&amp;layout=compact&amp;bg_color=161c28&amp;title_color=e7c48b&amp;text_color=d8dee8&amp;border_color=414b5a" alt="Top languages" />
   <br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaymax-6&amp;bg_color=100e12&amp;color=e8bc79&amp;line=ad3945&amp;point=86dce8&amp;area=true&amp;area_color=6d222c&amp;hide_border=false&amp;border_color=604036" alt="GitHub contribution activity" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaymax-6&amp;bg_color=161c28&amp;color=e7c48b&amp;line=94d9cc&amp;point=e7c48b&amp;area=true&amp;area_color=34565c&amp;hide_border=false&amp;border_color=414b5a" alt="GitHub contribution activity" />
 </div>
 
 ## 06 / Contact
